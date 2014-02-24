@@ -41,7 +41,7 @@ Arch Linuxのビルドシステムを参考にしています。
             * make test
     * package [必須]
         * $source_directoryからパッケージに含めるファイルを移動
-            * fakerootでファイルの権限を設定
+            * ~~fakerootでファイルの権限を設定~~
             * make DESTDIR=$package_directory install
 
 #### リンク
