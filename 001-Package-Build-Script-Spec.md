@@ -42,6 +42,7 @@ Arch Linuxのビルドシステムを参考にしています。
     * package [必須]
         * $source_directoryからパッケージに含めるファイルを移動
             * ~~fakerootでファイルの権限を設定~~
+                * ユーザースペースのためのパッケージなのでビルドに管理者権限を必要とするようなことがあってはダメ
             * make DESTDIR=$package_directory install
 
 #### リンク
