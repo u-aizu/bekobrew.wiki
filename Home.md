@@ -15,7 +15,7 @@ UNDER CONSTRUCTION
 `bekorc` というファイルを source コマンドで実行するだけで環境変数などがいい感じに設定されて、bekobrew 自身を含め信用済みのパッケージ（ビルド時に最低限必要なりそうなパッケージ）などがすぐに使える。
 
 ```
-$ echo 'source /path/to/bekobrew/bekorc' >> ~/.bashrc
+$ echo 'source /path/to/bekobrew/etc/bekorc' >> ~/.bashrc
 $ source ~/.bashrc
 $ bekobrew --version
 bekobrew 1.2.3
