@@ -43,17 +43,25 @@ $ awesome-pkg --version
 awesome-pkg 1.2.3
 ```
 
-#### BKGBUILD
+#### BEKOBUILD
+
+要素はPKGBUILDを参考にして、YAMLで書く
 
 ```
-bkg_name="パッケージ名"
-bkg_version="バージョン"
-bkg_deps=( 依存するパッケージ )
-bkg_sources=( アーカイブのURL )
-bkg_sums=( アーカイブのハッシュ値 )
-bkg_build() { make など }
-bkg_package() { make install など }
-bkg_test() { 動作確認 }
+name: "パッケージ名"
+version: "バージョン"
+deps: (Array)
+  - 依存パッケージ名
+sources: (Array)
+  - アーカイブのURL
+sums: (Array, SHA-256)
+  - アーカイブのハッシュ値
+build: (Array, Shell Script)
+  - make など
+package: (Array, Shell Script)
+  - make install など
+test: (Array, Shell Script)
+  - テスト
 ```
 
 * PKGBUILD - ArchWiki: https://wiki.archlinux.org/index.php/PKGBUILD
