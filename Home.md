@@ -47,7 +47,7 @@ awesome-pkg 1.2.3
 
 要素はPKGBUILDを参考にして、YAMLで書く
 
-```
+```yaml
 name: "パッケージ名"
 version: "バージョン"
 deps: (Array)
