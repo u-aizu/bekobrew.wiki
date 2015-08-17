@@ -51,7 +51,9 @@ awesome-pkg 1.2.3
 name: "パッケージ名"
 version: "バージョン"
 deps: (Array)
-  - 依存パッケージ名
+  - 実行時の依存パッケージ
+devdeps: (Array)
+  - ビルド時の依存パッケージ
 sources: (Array)
   - アーカイブのURL
 sums: (Array, SHA-256)
