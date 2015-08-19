@@ -48,6 +48,7 @@ awesome-pkg 1.2.3
 要素はPKGBUILDを参考にして、YAMLで書く
 
 ```yaml
+from: "forkするビルドスクリプトを指定" [optional]
 name: "パッケージ名"
 version: "バージョン"
 deps: (Array)
