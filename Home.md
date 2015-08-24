@@ -45,6 +45,8 @@ awesome-pkg 1.2.3
 
 #### BEKOBUILD
 
+https://github.com/u-aizu/bekobrew/issues/33
+
 要素はPKGBUILDを参考にして、YAMLで書く
 
 ```yaml
